@@ -33,7 +33,7 @@ These insights empower stakeholders with key business metrics, enabling strategi
 
 ## License
 
-This project is not licensed for free use, modification, or sharing.  It is view only.
+This project is not licensed for free use, modification, or sharing.  It is intended as View Only.
 
 ---
 
