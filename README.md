@@ -35,6 +35,8 @@ These insights empower stakeholders with key business metrics, enabling strategi
 
 This project is not licensed for free use, modification, or sharing.  It is view only.
 
+---
+
 #### About Me
 
 Hello! I am James Treece, an IT and financial services career professional with over 30 years of experience and a desire to continue learning.
